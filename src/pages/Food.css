@@ -1,0 +1,47 @@
+.food-header {
+  background: linear-gradient(135deg, #92400e, #d97706);
+  padding: 3rem 0; margin-bottom: 2.5rem; color: white;
+}
+.food-header .section-title, .food-header .section-subtitle { color: white; }
+.food-header .section-subtitle { color: rgba(255,255,255,0.8); }
+.food-body { padding-bottom: 3rem; }
+
+.food-filters {
+  display: flex; align-items: center; gap: 0.5rem;
+  flex-wrap: wrap; margin-bottom: 2rem;
+}
+.filter-btn {
+  padding: 0.45rem 1.1rem; border-radius: 999px;
+  border: 2px solid var(--border); background: var(--card-bg);
+  color: var(--text-secondary); font-family: 'DM Sans'; font-weight: 600;
+  font-size: 0.85rem; cursor: pointer; transition: all 0.2s;
+}
+.filter-btn:hover { border-color: var(--gold); color: var(--text-primary); }
+.filter-btn.active { background: var(--gold); border-color: var(--gold); color: #000; }
+.food-count { margin-left: auto; color: var(--text-secondary); font-size: 0.85rem; }
+
+.food-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.food-card { height: 100%; }
+.food-img-wrap { position: relative; }
+.food-img { width: 100%; height: 200px; object-fit: cover; transition: transform 0.4s; }
+.food-card:hover .food-img { transform: scale(1.05); }
+.food-badges {
+  position: absolute; top: 0.75rem; left: 0.75rem;
+  display: flex; gap: 0.4rem; flex-wrap: wrap;
+}
+.food-body { padding: 1.25rem; }
+.food-name { font-family: 'DM Sans'; font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem; }
+.food-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem; }
+
+.food-rating-row { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.rating-label { display: block; font-size: 0.75rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.stars { display: flex; gap: 2px; }
+.star {
+  background: none; border: none; font-size: 1.2rem; cursor: pointer;
+  color: var(--border); transition: color 0.15s, transform 0.15s; padding: 0;
+}
+.star.filled { color: var(--gold); }
+.star:hover { transform: scale(1.2); }

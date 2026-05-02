@@ -1,0 +1,52 @@
+.exp-header {
+  background: linear-gradient(135deg, #0a1628, #0f2040);
+  padding: 3rem 0;
+  margin-bottom: 2.5rem;
+  color: white;
+}
+.exp-header .section-title { color: white; }
+.exp-header .section-subtitle { color: rgba(255,255,255,0.65); }
+
+.exp-body { padding-bottom: 3rem; }
+.exp-section { margin-bottom: 3rem; }
+.exp-section-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.2rem; font-weight: 700;
+  color: var(--text-primary); margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--border);
+}
+
+/* Timeline */
+.timeline { display: flex; flex-direction: column; gap: 0; position: relative; }
+.timeline::before {
+  content: ''; position: absolute; left: 11px; top: 12px; bottom: 12px;
+  width: 2px; background: var(--border);
+}
+.timeline-item { display: flex; gap: 1.5rem; align-items: flex-start; position: relative; padding-bottom: 1.25rem; }
+.timeline-dot {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--blue); border: 3px solid var(--bg);
+  flex-shrink: 0; margin-top: 1rem; z-index: 1;
+  box-shadow: 0 0 0 3px rgba(26,86,219,0.2);
+}
+.timeline-card { flex: 1; padding: 1.25rem 1.5rem; cursor: pointer; }
+.timeline-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.timeline-role { font-family: 'DM Sans'; font-size: 1rem; font-weight: 700; color: var(--text-primary); }
+.timeline-meta { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-top: 0.25rem; }
+.timeline-company { font-weight: 600; color: var(--blue); font-size: 0.9rem; }
+.timeline-period { color: var(--text-secondary); font-size: 0.8rem; }
+.timeline-body { padding-top: 1rem; }
+.timeline-body p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1rem; }
+.timeline-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.expand-icon { color: var(--text-secondary); font-size: 0.75rem; }
+
+/* Skills */
+.skills-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.skills-grid { display: flex; flex-direction: column; gap: 1.25rem; }
+.skill-item {}
+.skill-meta { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+.skill-name { font-weight: 600; font-size: 0.9rem; color: var(--text-primary); }
+.skill-pct { font-size: 0.85rem; color: var(--text-secondary); font-weight: 600; }
+.skill-track { background: var(--border); border-radius: 999px; height: 8px; overflow: hidden; }
+.skill-fill { height: 100%; border-radius: 999px; transition: width 0.8s cubic-bezier(0.4,0,0.2,1); }

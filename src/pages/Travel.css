@@ -1,0 +1,64 @@
+.travel-header {
+  background: linear-gradient(135deg, #0c4a6e, #1a56db);
+  padding: 3rem 0; margin-bottom: 2.5rem; color: white;
+}
+.travel-header .section-title { color: white; }
+.travel-header .section-subtitle { color: rgba(255,255,255,0.7); }
+.travel-body { padding-bottom: 3rem; }
+.destinations-list { display: flex; flex-direction: column; gap: 1.5rem; }
+
+/* Destination card */
+.destination-card { overflow: visible; }
+.dest-preview { position: relative; cursor: pointer; }
+.dest-thumb { width: 100%; height: clamp(220px, 40vw, 380px); object-fit: cover; display: block; transition: transform 0.4s; }
+.destination-card:hover .dest-thumb { transform: scale(1.02); }
+.dest-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 2rem; gap: 0.5rem;
+}
+.dest-name { font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 900; color: white; }
+.dest-tagline { color: rgba(255,255,255,0.8); font-size: 0.95rem; margin-bottom: 0.5rem; }
+
+/* Details */
+.dest-details { border-top: 1px solid var(--border); }
+.dest-info { padding: 1.75rem; }
+.dest-info p { color: var(--text-secondary); line-height: 1.75; margin-bottom: 1.25rem; }
+.dest-highlights { display: flex; flex-direction: column; gap: 0.75rem; }
+.highlights-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+/* Carousel */
+.carousel { position: relative; overflow: hidden; background: #000; }
+.carousel-track { position: relative; }
+.carousel-img { width: 100%; height: clamp(200px, 45vw, 420px); object-fit: cover; display: block; }
+.carousel-caption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  padding: 1.5rem 1.25rem 1rem;
+  display: flex; flex-direction: column; gap: 0.25rem;
+}
+.carousel-caption strong { color: white; font-size: 0.9rem; }
+.carousel-caption span { color: rgba(255,255,255,0.7); font-size: 0.8rem; }
+
+.carousel-btn {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(255,255,255,0.2); border: none; color: white;
+  width: 44px; height: 44px; border-radius: 50%; font-size: 1.5rem;
+  cursor: pointer; transition: background 0.2s;
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(4px);
+}
+.carousel-btn:hover { background: rgba(255,255,255,0.35); }
+.carousel-btn.prev { left: 0.75rem; }
+.carousel-btn.next { right: 0.75rem; }
+
+.carousel-dots {
+  position: absolute; bottom: 0.75rem; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 0.4rem;
+}
+.dot {
+  width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.4);
+  border: none; cursor: pointer; transition: background 0.2s, transform 0.2s;
+}
+.dot.active { background: white; transform: scale(1.3); }
